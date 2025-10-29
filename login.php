@@ -1,4 +1,5 @@
 <?php
+// Fungsi untuk mengecek login user
 // ============================================
 // Sistem Login Sederhana
 // Dibuat oleh: Muhammad Ikhwan Manshur
